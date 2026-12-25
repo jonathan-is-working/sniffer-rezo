@@ -8,7 +8,7 @@
 
 `sniffer_rezo` is a small network packet sniffer in C that runs in the background and writes each captured packet to a log file.
 
-![Log file open in an editor, listing timestamps, source and destination IP, protocol and packet size](assets/screenshots/banner_1.png)
+<img src="assets/screenshots/banner_1.png" width="520" alt="Log file open in an editor: a DNS request and its reply over UDP, then a TCP packet to port 443, each with addresses, ports, protocol and size">
 
 </div>
 
