@@ -2,11 +2,11 @@
 
 # 📡 sniffer_rezo
 
-**See what goes through your network, straight from a tiny C daemon.**
+**See who your Linux machine is talking to.**
 
 [![Platform: Linux](https://img.shields.io/badge/platform-Linux-informational)](#build)
 
-`sniffer_rezo` is a network packet sniffer that runs in the background on Linux and writes each captured packet to a log file.
+`sniffer_rezo` is a small network packet sniffer in C that runs in the background and writes each captured packet to a log file.
 
 ![Log file open in an editor, listing timestamps, source and destination IP, protocol and packet size](assets/screenshots/banner_1.png)
 
@@ -18,9 +18,9 @@ It needs root to open its raw socket; use it only on networks you are allowed to
 
 ## Features
 
-- **Start it and walk away.** It forks twice, detaches from the terminal and logs to `/var/log/sniffer_rezo.log`.
-- **Read each packet at a glance.** Timestamp, source and destination IP, TCP or UDP ports, protocol (TCP, UDP, ICMP) and size.
-- **Run it as a service.** A systemd unit, `sniffer_rezo.service`, is included.
+- **Start it and walk away** - it keeps logging in the background after you close the terminal.
+- **Read traffic at a glance** - time, addresses, ports, protocol and size, packet by packet.
+- **Run it as a service** - a ready-made systemd unit is included.
 
 ## Build
 
